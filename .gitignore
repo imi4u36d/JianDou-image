@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Generated images (outputs are regenerated)
+outputs/**/*.png
+outputs/**/*.jpg
+outputs/**/*.jpeg
+
+# Test images (large reference files)
+test/*.png
+test/*.jpg
+test/*.jpeg
+
+# IDE
+.vscode/
+.idea/
+
+# AI tool config (local settings)
+.claude/
+
+# OS
+.DS_Store

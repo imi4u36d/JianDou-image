@@ -1,0 +1,10 @@
+[project]
+name = "jiandou-image"
+version = "0.1.0"
+description = "A Python image generation toolkit supporting multiple open-source models (Flux2 Klein, Z-Image Turbo)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mflux>=0.17.5",
+    "requests>=2.33.1",
+]
